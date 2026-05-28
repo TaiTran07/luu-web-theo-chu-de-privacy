@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chính sách quyền riêng tư - Lưu web theo chủ đề</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --card: #ffffff;
+      --text: #172033;
+      --muted: #5b667a;
+      --primary: #2563eb;
+      --border: #d9e2ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 40px 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+    h1 {
+      margin: 0 0 8px;
+      color: var(--primary);
+      font-size: 30px;
+      line-height: 1.25;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 20px;
+      color: #0f172a;
+    }
+    p, li { color: var(--muted); }
+    ul { padding-left: 22px; }
+    .meta {
+      margin-bottom: 24px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .contact {
+      margin-top: 28px;
+      padding: 16px;
+      border-radius: 12px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+    }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <h1>Chính sách quyền riêng tư</h1>
+      <div class="meta">Tiện ích: <strong>Lưu web theo chủ đề</strong> · Cập nhật: 28/05/2026</div>
+
+      <p>
+        Chính sách này giải thích cách tiện ích <strong>Lưu web theo chủ đề</strong> xử lý dữ liệu của người dùng.
+        Tiện ích được thiết kế để giúp người dùng lưu, phân loại, ghi chú, sao lưu và mở lại các website theo từng chủ đề hoặc workspace.
+      </p>
+
+      <h2>1. Dữ liệu được lưu</h2>
+      <p>Tiện ích có thể lưu các dữ liệu do người dùng chủ động tạo hoặc lưu trong quá trình sử dụng, bao gồm:</p>
+      <ul>
+        <li>Tên chủ đề do người dùng tạo.</li>
+        <li>Tiêu đề website và URL website do người dùng lưu.</li>
+        <li>Domain website.</li>
+        <li>Ghi chú ngắn do người dùng nhập.</li>
+        <li>Trạng thái ghim website.</li>
+        <li>Workspace gồm các tab/website do người dùng chọn lưu.</li>
+        <li>Dữ liệu backup/export/import JSON do người dùng thao tác.</li>
+      </ul>
+
+      <h2>2. Cách lưu trữ dữ liệu</h2>
+      <p>
+        Dữ liệu được lưu trên trình duyệt của người dùng bằng <strong>chrome.storage.local</strong>.
+        Nếu người dùng bật tính năng đồng bộ, dữ liệu có thể được lưu bằng <strong>chrome.storage.sync</strong> theo cơ chế đồng bộ của Chrome.
+      </p>
+
+      <h2>3. Không thu thập dữ liệu cá nhân lên máy chủ</h2>
+      <p>
+        Tiện ích không sử dụng máy chủ backend riêng, không gửi dữ liệu của người dùng về máy chủ của nhà phát triển,
+        không theo dõi người dùng, không hiển thị quảng cáo, không bán và không chia sẻ dữ liệu người dùng cho bên thứ ba.
+      </p>
+
+      <h2>4. Mục đích sử dụng dữ liệu</h2>
+      <p>Dữ liệu chỉ được sử dụng để cung cấp các chức năng chính của tiện ích, bao gồm:</p>
+      <ul>
+        <li>Lưu website theo chủ đề.</li>
+        <li>Tìm kiếm lại website đã lưu.</li>
+        <li>Ghi chú và ghim website quan trọng.</li>
+        <li>Mở lại từng website hoặc toàn bộ website trong một chủ đề/workspace.</li>
+        <li>Xuất, nhập và khôi phục dữ liệu backup.</li>
+      </ul>
+
+      <h2>5. Quyền của người dùng</h2>
+      <p>
+        Người dùng có thể xóa từng website, xóa chủ đề hoặc xóa toàn bộ dữ liệu bất kỳ lúc nào trong trang tùy chọn của tiện ích.
+        Khi người dùng gỡ tiện ích khỏi Chrome, dữ liệu cục bộ của tiện ích cũng có thể bị xóa theo cơ chế của trình duyệt.
+      </p>
+
+      <h2>6. Quyền tiện ích sử dụng</h2>
+      <ul>
+        <li><strong>storage:</strong> dùng để lưu dữ liệu chủ đề, website, ghi chú, workspace, cài đặt và backup.</li>
+        <li><strong>tabs:</strong> dùng để lấy tiêu đề/URL tab hiện tại khi người dùng bấm lưu, lấy danh sách tab khi người dùng lưu workspace và mở lại các website đã lưu.</li>
+      </ul>
+
+      <h2>7. Liên hệ</h2>
+      <div class="contact">
+        <p><strong>Nhà phát triển:</strong> Tài Trần</p>
+        <p><strong>Email:</strong> <a href="mailto:Taitran73888@gmail.com">Taitran73888@gmail.com</a></p>
+        <p>
+          Nếu bạn có góp ý, báo lỗi hoặc đề xuất chức năng mới, vui lòng gửi email để tôi cải thiện extension ngày càng tốt hơn trong các phiên bản tiếp theo.
+        </p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
